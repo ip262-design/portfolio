@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a sophomore biomedical engineering student at Cornell University. I enjoy 3D modeling and prototyping, as well as working in wet lab experiments. I am looking for an internship providing industry experience in the medical devices field.
