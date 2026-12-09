@@ -11,21 +11,22 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Bachelor of Science degree candidate, with a major in Biomedical Engineering, and experience in computer aided design, computer science, hospital settings, and teaching, with a passion for helping others and learning new things. Looking for a biotechnology or engineering role in the medical industry to learn clinical skills and apply critical thinking and problem solving skills to real world experiences.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Biomedical Engineering*  
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Software:** Blender, OnShape
+- **Programming:** Python, C++  
+- **Labratory:** PCR, ELISA, Gel Electrophoresis
+- **Tools:** 3D Printing, Laser Cutting
 
 ---
 
