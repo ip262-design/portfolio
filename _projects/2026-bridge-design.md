@@ -117,7 +117,7 @@ A = cross-sectional area
 
 Then to determine the max force that occurs in the truss including both the loads as well as the self weight of the truss, I worked through calculating the weight of each member and then determining the internal forces that resulted from that, where each weight is W<sub>i</sub> = &rho;A<sub>i</sub>L<sub>i</sub>g. Example calculations shown below.
 
-<div style="display: flex; gap: 16px; align-items: flex-start;">
+<div div markdown="1" style="display: flex; gap: 16px; align-items: flex-start;">
   <img src="/assets/images/calculating-self-weight-joints.jpeg" alt="Calculating self weight joints" style="width: 50%; height: auto;">
   <img src="/assets/images/calculating-self-weight-members.jpeg" alt="Calculating self weight members" style="width: 50%; height: auto;">
 </div>
@@ -131,7 +131,7 @@ I focused on finding the max force, factor of safety, deflection, and total trus
 
 After doing the following calculations, I put together a summary of the final values for each iteration to better understand which is the best choice to go with.
 
-<div style="display: flex; gap: 16px; align-items: flex-start;">
+<div div markdown="1" style="display: flex; gap: 16px; align-items: flex-start;">
   <img src="/assets/images/fos-deflection-calculations.jpeg" alt="FoS and Deflection Calculations" style="width: 50%; height: auto;">
   <img src="/assets/images/truss-mass-calculations.jpeg" alt="2-Truss Mass Calculations" style="width: 50%; height: auto;">
 </div>
