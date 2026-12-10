@@ -13,7 +13,7 @@ imagealt: Illustration of a truss
 
 This proposal presents a structural design for a 12 m symmetrical pedestrian truss that is capable of supporting a distributed load of up to 30 kN across the 2.0 m width of the bridge. To satisfy a factor of safety of at least 2.0 and a maximum vertical deflection of 25 mm while minimizing the total weight of the structure, this design proposes using a Warren truss configuration with a height of 2.4 m with pin and roller supports. 
 
-All members are constructed from 6061-T6 Aluminum using a 19.05 mm x 19.05 mm x 1.6 mm square tube. The full bridge structure comes out to a total weight of 32.20 kg. Under worst case symmetric loading, the compression member maintains a factor of safety of 2.83, and maximum vertical deflection is limited to 23.8 mm. By selecting cross-sectional dimensions to fit specific tensile and compressive load needs, the proprosed truss meets all safety criteria with minimal material usage. 
+All members are constructed from 6061-T6 Aluminum using a 19.05 mm x 19.05 mm x 1.6 mm square tube. The full bridge structure comes out to a total weight of 32.20 kg. Under worst case symmetric loading, the compression member maintains a factor of safety of 2.83, and maximum vertical deflection is limited to 23.8 mm. By selecting cross-sectional dimensions to fit specific tensile and compressive load needs, the proposed truss meets all safety criteria with minimal material usage. 
 
 > **Initial Sketches and Proposed Truss Geometry**
 
