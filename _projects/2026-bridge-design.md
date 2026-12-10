@@ -45,7 +45,7 @@ Free body diagrams of first the distributed load, followed by the resulting join
 
 I then worked through analyzing each internal force in every member of the truss to determine the members that would have to govern the material and cross sections chosen for the truss. Below are example calculations. 
 
-<div style="display: flex; gap: 16px; align-items: flex-start;">
+<div markdown="1" style="display: flex; gap: 16px; align-items: flex-start;">
   <img src="/assets/images/member-force-analysis-1.jpeg" alt="Method of Joints example" style="width: 50%; height: auto;">
   <img src="/assets/images/member-force-analysis-2.jpeg" alt="Method of Sections example" style="width: 50%; height: auto;">
 </div>
